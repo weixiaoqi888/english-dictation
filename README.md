@@ -4,6 +4,14 @@
 
 A native macOS English dictation app with local learning progress, CSV import, full backup/restore, and on-device dictionary examples and speech. No cloud account or online API is required.
 
+## 中文使用指南（新手推荐）
+
+- [在线阅读中文使用指南](USER_GUIDE.md)
+- [下载Word版使用指南](https://github.com/weixiaoqi888/english-dictation/raw/refs/heads/main/docs/English-Dictation-USER-GUIDE.docx)
+- [下载English Dictation V1.1](https://github.com/weixiaoqi888/english-dictation/releases/tag/v1.1)
+
+使用指南以Markdown版为母本，Word版为方便下载阅读的派生版本。
+
 ## 功能
 
 - 每轮最多30题，先听后答；提交后展示判题、差异和系统词典。
